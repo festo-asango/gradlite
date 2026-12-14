@@ -3,7 +3,7 @@
 **A reverse-mode automatic differentiation engine and neural-network library, built from
 scratch on NumPy.**
 
-![CI](https://github.com/sharp-boy799/gradlite/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/festo-asango/gradlite/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-numpy-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
